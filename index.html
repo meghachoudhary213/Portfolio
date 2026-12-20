@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Megha Choudhary | Creative Full Stack Developer & MCA Graduate</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="Explore Megha Choudhary's luxury editorial developer portfolio. Features custom high-fashion layouts, interactive gold canvas glitter, and responsive resume matrices.">
+  <meta name="keywords"
+    content="Megha Choudhary, Portfolio, Full Stack Developer, MCA, Jabalpur Engineering College, SQL, Python, Flask, React.js, High Fashion Portfolio, Editorial Portfolio, HTML, CSS, JavaScript">
+  <meta name="author" content="Megha Choudhary">
+  <meta name="theme-color" content="#120203">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Megha Choudhary | Creative Full Stack Developer & MCA Student">
+  <meta property="og:description"
+    content="Explore Megha Choudhary's luxury editorial developer portfolio. Features custom high-fashion layouts, cursive monograms, and responsive resume matrices.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/meghachoudhary213">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Link Local Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Particle Background Canvas (Floating Gold Glitter) -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Interactive Custom Cursor Trailer -->
+  <div class="custom-cursor" id="custom-cursor"></div>
+  <div class="custom-cursor-ring" id="custom-cursor-ring"></div>
+
+  <!-- Sound Toggle Control Switch -->
+  <button class="sound-toggle" id="sound-toggle" aria-label="Toggle Sound Effects">
+    <i class="fa-solid fa-volume-xmark" id="sound-icon"></i>
+    <span id="sound-text">SOUND OFF</span>
+  </button>
+
+  <!-- Main Page Content Wrapper -->
+  <div class="editorial-wrapper">
+
+    <!-- ===================================================
+         SECTION 1: THE HERO BANNER
+         =================================================== -->
+    <header class="editorial-section hero-layout" id="hero-spread">
+      <!-- Cursive background letter "M" -->
+      <div class="cursive-monogram" style="top: -20px; left: -40px;">M</div>
+
+      <div class="hero-text-block">
+        <span class="hero-subtitle">WELCOME TO MY DIGITAL EDITORIAL</span>
+        <h1 class="hero-title">Hi, I'm <span>Megha Choudhary</span>.</h1>
+        <div class="hero-typing">
+          <span id="typing-text"></span><span class="hero-typing-cursor"></span>
+        </div>
+        <p class="hero-summary">
+          Motivated MCA student with extensive knowledge of Full Stack Web Development, database management, and SQL
+          structures. Appointed Placement Coordinator at Jabalpur Engineering College for leadership and organizational
+          skills.
+        </p>
+      </div>
+
+      <div class="hero-image-frame" data-tilt>
+        <div class="image-frame-overlay-accent"></div>
+        <div class="hero-img-box">
+          <img src="images/megha.jpg" alt="Megha Choudhary Hero Portrait">
+        </div>
+      </div>
+    </header>
+
+    <!-- ===================================================
+         SECTION 2: EDITORIAL PROFILE (About Me)
+         =================================================== -->
+    <section class="editorial-section profile-section" id="profile-spread">
+      <!-- Cursive background letter "C" -->
+      <div class="cursive-monogram" style="top: 20px; right: -20px; font-size: 26rem;">C</div>
+
+      <div class="profile-collage" data-tilt>
+        <div class="profile-collage-frame">
+          <div class="arch-img-box">
+            <img src="images/barfly.JPG" alt="Megha Choudhary Portrait Arch">
+          </div>
+          <!-- Vintage Black & White Overlapping Polaroid Frame matching the reference -->
+          <div class="mini-overlap-frame" data-tilt>
+            <img src="images/meghablack.JPG" alt="Megha Choudhary Retro Mini Snapshot">
+          </div>
+        </div>
+      </div>
+
+      <div class="profile-content-block">
+        <h2>About Me <span>Megha Choudhary</span></h2>
+        <p>
+          I am a passionate Full Stack Web Developer and software engineering aspirant based in India. As a dedicated
+          MCA postgraduate student at Jabalpur Engineering College, I focus on constructing secure, responsive web
+          applications and solid relational databases. With a strong interest in learning emerging technologies, I seek
+          fresher opportunities or internships where I can make meaningful contributions to active engineering teams.
+        </p>
+
+        <!-- Elegant minimalist circular social buttons styled like the user reference -->
+        <div class="editorial-socials">
+          <a href="https://github.com/meghachoudhary213" target="_blank" class="editorial-social-btn"
+            aria-label="GitHub Profile">
+            <div class="social-circle-badge">
+              <i class="fa-brands fa-github"></i>
+            </div>
+            <span class="social-label">GitHub</span>
+          </a>
+          <a href="https://www.linkedin.com/in/megha-choudhary04" target="_blank" class="editorial-social-btn"
+            aria-label="LinkedIn Profile">
+            <div class="social-circle-badge">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+            <span class="social-label">LinkedIn</span>
+          </a>
+          <a href="mailto:meghac213@gmail.com" class="editorial-social-btn" aria-label="Email Megha">
+            <div class="social-circle-badge">
+              <i class="fa-regular fa-envelope"></i>
+            </div>
+            <span class="social-label">Email</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         SECTION 3: TECHNICAL SKILLS & EDUCATION COLUMNS
+         =================================================== -->
+    <section class="editorial-section skills-layout" id="skills-spread">
+      <!-- Cursive background letter "S" -->
+      <div class="cursive-monogram" style="bottom: -40px; left: -60px;">S</div>
+
+      <div class="magazine-header">
+        <h3>Technical Credentials</h3>
+        <div class="magazine-columns">
+
+          <!-- Column 1: Core Technologies -->
+          <div class="magazine-col">
+            <div class="skills-list-block">
+              <h4>Frontend Technologies</h4>
+              <p>HTML5, CSS3, JavaScript (ES6+), React.js, Bootstrap Framework, Responsive Design</p>
+            </div>
+            <div class="skills-list-block">
+              <h4>Backend Technologies</h4>
+              <p>Python Development, Flask Web Framework, Node.js Basics, REST API Architectures</p>
+            </div>
+            <div class="skills-list-block">
+              <h4>Database Management</h4>
+              <p>Structured Query Language (SQL), Relational Database Management, MySQL Database, SQL Server</p>
+            </div>
+          </div>
+
+          <!-- Column 2: Tools & Soft Skills -->
+          <div class="magazine-col">
+            <div class="skills-list-block">
+              <h4>Tools & Platforms</h4>
+              <p>Git Version Control, GitHub Repositories, VS Code Editor</p>
+            </div>
+            <div class="skills-list-block">
+              <h4>Honors & Accolades</h4>
+              <p>HackerRank SQL Certifications (Basic, Intermediate & Advanced). HackerRank & LinkedIn Python Skill
+                Badges.</p>
+            </div>
+            <div class="skills-list-block soft-skills-block">
+              <h4>Soft Skills</h4>
+              <span class="soft-skill-tag">Problem Solving</span>
+              <span class="soft-skill-tag">Communication</span>
+              <span class="soft-skill-tag">Team Collaboration</span>
+              <span class="soft-skill-tag">Time Management</span>
+              <span class="soft-skill-tag">Placement Coordinator</span>
+              <span class="soft-skill-tag">Quick Learner</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Education timelines column -->
+      <div class="education-col">
+        <h3
+          style="font-family: var(--font-heading); font-size: 2.8rem; font-weight: 400; border-bottom: 1.5px solid rgba(201, 160, 84, 0.3); padding-bottom: 8px;">
+          Education</h3>
+
+        <!-- JEC Jabalpur -->
+        <div class="edu-magazine-card">
+          <span class="edu-badge">2024 - 2026</span>
+          <h4 class="edu-title">Master of Computer Applications</h4>
+          <span class="edu-subtitle">Jabalpur Engineering College, Jabalpur</span>
+          <p class="edu-desc">Postgraduate program focusing on advanced software systems, database structures, full
+            stack architectures, and server technologies.</p>
+        </div>
+
+        <!-- BSc College -->
+        <div class="edu-magazine-card">
+          <span class="edu-badge">2021 - 2024</span>
+          <h4 class="edu-title">Bachelor of Computer Science</h4>
+          <span class="edu-subtitle">Govt. Model Science College, Jabalpur</span>
+          <p class="edu-desc">Fundamental undergraduate focus in data structures, procedural logic, object-oriented
+            concepts, and relational SQL databases.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         SECTION 4: 3-COLUMN PROJECTS SHOWCASE GALLERY
+         =================================================== -->
+    <section class="editorial-section" id="projects-spread">
+      <!-- Cursive background letter "P" -->
+      <div class="cursive-monogram" style="top: -60px; right: -40px;">P</div>
+
+      <div class="projects-section-header">
+        <h3>Featured <span>Works</span></h3>
+        <p
+          style="color: var(--text-secondary); font-family: var(--font-heading); font-size: 1.15rem; letter-spacing: 2px; text-transform: uppercase; margin-top: 10px;">
+          Select works from academic & personal repositories</p>
+      </div>
+
+      <div class="gallery-grid">
+
+        <!-- Project 1: Job Recommendation -->
+        <article class="gallery-card" data-tilt>
+          <div class="gallery-card-inner">
+            <div class="gallery-img-box">
+              <img src="images/project_job.png" alt="Job & Career Recommendation System Logo">
+            </div>
+            <h4 class="gallery-title">Job & Career System</h4>
+            <p class="gallery-desc">Developed an intelligent web-based platform to recommend optimal job pathways based
+              on user skills, interests, and profile datasets.</p>
+            <div class="gallery-tech">
+              <span class="gallery-pill">Python</span>
+              <span class="gallery-pill">Flask</span>
+              <span class="gallery-pill">MySQL</span>
+            </div>
+          </div>
+          <a href="#" class="gallery-action-btn launch-demo"
+            data-src="https://raw.githack.com/robbyleonardi/super-looper/master/index.html">
+            <span>Explore Architecture</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </article>
+
+        <!-- Project 2: Aarogya Connect -->
+        <article class="gallery-card" data-tilt>
+          <div class="gallery-card-inner">
+            <div class="gallery-img-box">
+              <img src="images/project_aarogya.png" alt="Aarogya Connect App Logo">
+            </div>
+            <h4 class="gallery-title">Aarogya Connect App</h4>
+            <p class="gallery-desc">A unified digital healthcare coordination app designed to facilitate communication,
+              doctor search portals, and integrated patient awareness.</p>
+            <div class="gallery-tech">
+              <span class="gallery-pill">React.js</span>
+              <span class="gallery-pill">Node.js</span>
+              <span class="gallery-pill">REST APIs</span>
+              <span class="gallery-pill">MySQL</span>
+            </div>
+          </div>
+          <a href="#" class="gallery-action-btn launch-demo"
+            data-src="https://raw.githack.com/jake-albaugh/wind-chimes/master/index.html">
+            <span>Explore Architecture</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </article>
+
+        <!-- Project 3: Student Database -->
+        <article class="gallery-card" data-tilt>
+          <div class="gallery-card-inner">
+            <div class="gallery-img-box">
+              <img src="images/project_student.png" alt="Student Database Management Logo">
+            </div>
+            <h4 class="gallery-title">Student Database</h4>
+            <p class="gallery-desc">A secure academic recording portal executing full CRUD workflows on student
+              databases, relational frameworks, and administrative dashboards.</p>
+            <div class="gallery-tech">
+              <span class="gallery-pill">SQL</span>
+              <span class="gallery-pill">Python</span>
+              <span class="gallery-pill">CRUD Ops</span>
+              <span class="gallery-pill">MySQL</span>
+            </div>
+          </div>
+          <a href="#" class="gallery-action-btn launch-demo"
+            data-src="https://raw.githack.com/mrdoob/three.js/master/examples/webgl_geometry_cube.html">
+            <span>Explore Architecture</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </article>
+
+        <!-- Project 4: Skill Square Learning (NEW) -->
+        <article class="gallery-card" data-tilt>
+          <div class="gallery-card-inner">
+            <div class="gallery-img-box">
+              <img src="images/project_skillsquare.png" alt="Skill Square Learning Logo">
+            </div>
+            <h4 class="gallery-title">Skill Square Learning</h4>
+            <p class="gallery-desc">A modern and robust online learning portal featuring detailed course management,
+              students enrollment progress, and unified MERN dashboard dashboards.</p>
+            <div class="gallery-tech">
+              <span class="gallery-pill">MongoDB</span>
+              <span class="gallery-pill">Express.js</span>
+              <span class="gallery-pill">React.js</span>
+              <span class="gallery-pill">Node.js</span>
+            </div>
+          </div>
+          <a href="https://skill-square-learning.onrender.com" target="_blank" class="gallery-action-btn">
+            <span>Visit Live Platform</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===================================================
+         SECTION 5: ELEGANT EDITORIAL DIRECT FORM
+         =================================================== -->
+    <section class="editorial-section contact-layout" id="contact-spread">
+      <!-- Cursive background letter "L" -->
+      <div class="cursive-monogram" style="bottom: -20px; right: -20px;">L</div>
+
+      <div class="contact-info-panel">
+        <h3>Let's Create <span>Together</span></h3>
+        <p>I am seeking internship and fresher roles in Full Stack Web Development and Software Engineering. Please
+          reach out to me via email or submit a direct message in the form.</p>
+
+        <div class="contact-coords">
+          <div class="coord-row">
+            <div class="coord-icon"><i class="fa-regular fa-envelope"></i></div>
+            <a href="mailto:meghac213@gmail.com">meghac213@gmail.com</a>
+          </div>
+          <div class="coord-row">
+            <div class="coord-icon"><i class="fa-solid fa-phone"></i></div>
+            <span>+91 9691832020</span>
+          </div>
+          <div class="coord-row">
+            <div class="coord-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <span>Jabalpur, Madhya Pradesh, India</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Minimal form spread styled exactly like a magazine catalog -->
+      <form class="editorial-form" id="contact-form">
+        <div class="form-group-editorial">
+          <label for="contact-name" class="form-label-editorial">Your full name</label>
+          <input type="text" id="contact-name" class="form-input-editorial" required autocomplete="name">
+        </div>
+
+        <div class="form-group-editorial">
+          <label for="contact-email" class="form-label-editorial">Email address</label>
+          <input type="email" id="contact-email" class="form-input-editorial" required autocomplete="email">
+        </div>
+
+        <div class="form-group-editorial">
+          <label for="contact-message" class="form-label-editorial">Brief summary message</label>
+          <textarea id="contact-message" class="form-input-editorial" required></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn-editorial">Send Message</button>
+
+        <!-- Ajax-like success fade overlay -->
+        <div class="editorial-success-overlay" id="form-success-overlay">
+          <div class="success-icon-editorial">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <h4 style="font-family: var(--font-heading); font-size: 1.8rem; color: var(--accent-gold); font-weight: 400;">
+            Message Delivered</h4>
+          <p style="color: var(--text-secondary); font-size: 0.95rem;">Thank you for writing. Megha Choudhary will
+            connect with you soon.</p>
+          <button type="button" class="submit-btn-editorial" id="success-reset-btn"
+            style="width: auto; padding: 6px 20px; font-size: 0.85rem; margin-top: 15px;">Send Another Message</button>
+        </div>
+      </form>
+    </section>
+
+  </div>
+
+  <!-- FLOATING PREVIEW MODAL SANDBOX -->
+  <div class="preview-modal" id="preview-modal">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 id="modal-project-title">Interactive Project Sandbox</h3>
+        <button class="close-modal-btn" id="close-modal" aria-label="Close Sandbox">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <!-- Loader / Placeholder -->
+        <div class="modal-placeholder" id="modal-placeholder">
+          <i class="fa-solid fa-spinner fa-spin"></i>
+          <p>Compiling and rendering project inside sandboxed iframe...</p>
+        </div>
+        <iframe class="modal-iframe" id="modal-iframe" title="Interactive Demo Frame" sandbox="allow-scripts"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Link Local Javascript Interaction Engine -->
+  <script src="script.js"></script>
+</body>
+
+</html>
